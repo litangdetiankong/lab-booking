@@ -31,6 +31,5 @@
 
 ## 对应仓库
 
-- `booking-agent-ml`：数据管线、训练/评测脚本、推理服务、验证表（git 可复算）
-- `lab-booking`：三模式接入、确认门槛、回归测试（commit 可 diff）
-- `booking-lab/LEARNING_LOG.md`：全周学习日志（含失败与改法）
+- GitHub 单仓：https://github.com/litangdetiankong/lab-booking（根目录 = 业务系统 + 三模式接入 + 确认门槛；`ml/` = 数据管线、训练/评测脚本、推理服务、验证表、适配器）
+- 学习日志（8 条以上失败与改法）本地留档，可当面展示
