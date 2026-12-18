@@ -1,0 +1,31 @@
+# ===== 依赖与构建产物 =====
+node_modules/
+dist/
+__pycache__/
+*.pyc
+
+# ===== Python 虚拟环境 =====
+.venv/
+venv/
+
+# ===== 密钥与环境配置（安全红线）=====
+.env
+.env.*
+!.env.example
+
+# ===== 日志与临时文件 =====
+*.log
+
+# ===== 编辑器与系统垃圾 =====
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# ===== 本地生成产物 =====
+chroma_db/
+uploads/
+
+# ===== 模型线训练产物（适配器已随仓，其余不进库）=====
+ml/runs/
+ml/data/FashionMNIST/
