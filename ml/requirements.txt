@@ -1,0 +1,15 @@
+# 训练与评测（Python 3.11，CUDA 12.6 环境）
+# torch 走 PyPI 默认源为 CPU 版；CUDA 12.6 环境安装：
+#   pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+torch==2.14.1
+transformers==4.57.1
+trl==0.24.0
+peft==0.17.1
+datasets==4.2.0
+accelerate==1.10.1
+safetensors>=0.4
+
+# model_server 推理服务（Python 3.11）
+fastapi==0.168.3
+uvicorn==0.58.0
+httpx==0.29.0
